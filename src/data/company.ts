@@ -1,29 +1,36 @@
 export const company = {
-  name: "HAUSMEISTER • KLEINREPARATUREN • GARTENPFLEGE",
+  name: "MOBILER SERVICE • KLEINREPARATUREN • MONTAGEN • GARTENPFLEGE",
+
   phone: "+43 6776 3460530",
+
   phoneRaw: "+4367763460530",
+
   emergency: "",
+
   email: "mytechnik.service@gmx.at",
+
   whatsapp: "+4367763460530",
-  address: "Wien, Österreich",
+
+  address: "Bad Erlach, Niederösterreich, Österreich",
 
   hero: {
-    badge:
-      "HAUSBETREUUNG & KLEINREPARATUREN IN WIEN, WIENER NEUSTADT & NIEDERÖSTERREICH",
+    badge: "MOBILER SERVICE FÜR KLEINREPARATUREN, MONTAGEN & HAUSHALTSGERÄTE",
 
-    title: "Kleinreparaturen & praktischer Hausservice",
+    title: "Kleinreparaturen & praktischer Service",
+
     highlight: "",
 
     description:
-      "Zuverlässige Hilfe bei Kleinreparaturen, Montagen, Hausbetreuung und einfachen Gartenarbeiten.",
+      "Praktische Hilfe bei Kleinreparaturen, Montagen, Gartenpflege, Haushaltsgeräten und Kaffeemaschinen – mobil in Wien, Niederösterreich und Umgebung.",
 
     services: [
       "Kleinreparaturen & Montagen",
-      "Hausbetreuung & Objektservice",
-      "Gartenpflege"
+      "Haushaltsgeräte & Kaffeemaschinen",
+      "Hausbetreuung & Gartenpflege"
     ],
 
     primaryButton: "Angebot anfordern",
+
     whatsappButton: "WhatsApp schreiben"
   },
 
@@ -44,15 +51,17 @@ export const company = {
     },
 
     support: {
-      value: "Schnelle Termine",
+      value: "Flexible Termine",
       label: "Nach Vereinbarung"
     },
 
     whatsapp: {
       number: "+4367763460530",
+
       url: "https://wa.me/4367763460530",
+
       defaultMessage:
-        "Hallo! Ich interessiere mich für Ihren Hausmeisterservice."
+        "Hallo! Ich interessiere mich für Kleinreparaturen, Montagen oder einen anderen Service."
     }
   }
 };

@@ -25,9 +25,9 @@ export default function Home({ onNavigate }: HomeProps) {
   };
 
   const heroHighlights = [
-    { label: 'Winterdienst nach § 93 StVO' },
-    { label: 'Hausbetreuung & Objektservice' },
-    { label: 'Professioneller Hausmeisterservice', spanClassName: 'col-span-2 sm:col-span-1' },
+    { label: 'Kleinreparaturen & Montagen' },
+    { label: 'Hausbetreuung & Gartenpflege' },
+    { label: 'Service für Haushaltsgeräte & Kaffeemaschinen', spanClassName: 'col-span-2 sm:col-span-1' },
   ];
 
   const advantages = [
@@ -166,7 +166,7 @@ export default function Home({ onNavigate }: HomeProps) {
               Unsere Kernleistungen
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-              Kleinreparaturen, Montage & Hausbetreuung
+              Kleinreparaturen, Montagen & Gartenpflege
             </h2>
             <p className="text-slate-500 text-sm sm:text-base leading-relaxed">
               Praktische Hilfe für Haus, Wohnung und Objekt – zuverlässig und unkompliziert.
@@ -176,13 +176,13 @@ export default function Home({ onNavigate }: HomeProps) {
           {/* Quick Grids of highlights */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             
-            {/* Service 1: Hausmeisterservice */}
+            {/* Service 1: Kleinreparaturen & Montagen */}
             <div className="bg-white p-8 rounded-2xl border border-slate-100 hover:border-slate-200 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
               <div className="h-12 w-12 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold mb-6 group-hover:bg-blue-600 group-hover:text-white transition-all">
                 <Shield className="h-6 w-6" />
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-700 transition-colors">
-                Hausmeisterservice
+                Kleinreparaturen & Montagen
               </h3>
               <p className="text-slate-500 text-sm leading-relaxed mb-6">
                 Kleine Reparaturen, Montagen und praktische Arbeiten rund um Haus, Wohnung und Objekt.
@@ -272,11 +272,11 @@ export default function Home({ onNavigate }: HomeProps) {
                 Warum Hausmeister Service?
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                Unsere 5 Erfolgsfaktoren für Ihre Zufriedenheit
+                Was uns wichtig ist
               </h2>
               <p className="text-slate-500 text-sm leading-relaxed mb-4">
-                Als inhabergeführtes Unternehmen legen wir großen Wert auf Zuverlässigkeit, Sorgfalt und persönliche Betreuung. Erfahren Sie mehr über unsere Arbeitsweise und unseren Service.
-              </p>
+  Wir bieten praktische Unterstützung bei Kleinreparaturen, Montagen und weiteren Arbeiten rund um Haus und Wohnung. Termine stimmen wir flexibel nach Ihrem Bedarf ab.
+</p>
 
               <div className="space-y-2.5">
                 {advantages.map((adv) => (
@@ -335,7 +335,7 @@ export default function Home({ onNavigate }: HomeProps) {
                       </div>
                       <div className="flex items-center gap-1.5 bg-slate-50 text-slate-600 text-xs font-semibold px-3.5 py-2 rounded-lg border border-slate-100">
                         <Check className="h-4 w-4 text-emerald-500" />
-                        In Ihrem Vertrag fixiert
+                        Flexible Termine
                       </div>
                     </div>
                   </div>
@@ -360,10 +360,10 @@ export default function Home({ onNavigate }: HomeProps) {
                 Persönlicher Kontakt & schnelle Anfrage
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-                Hausbetreuung & Kleinreparaturen
+                Kleinreparaturen & mobiler Service
               </h2>
               <p className="text-rose-100/80 text-sm sm:text-base leading-relaxed">
-                Praktische Unterstützung bei kleinen Reparaturarbeiten, der Instandhaltung Ihres Hauses und einfachen Hausarbeiten. Wir besprechen Ihr Anliegen und vereinbaren einen passenden Termin.
+                Praktische Unterstützung bei Kleinreparaturen, Montagen und weiteren Arbeiten rund um Haus und Wohnung. Wir besprechen Ihr Anliegen und vereinbaren einen passenden Termin.
               </p>
             </div>
 
